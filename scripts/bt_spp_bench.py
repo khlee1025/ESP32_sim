@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Bluetooth Classic SPP benchmark client for ESP32_SIM_BENCH."""
+"""Bluetooth Classic SPP benchmark client for ESP32_sim slave firmware."""
 
 from __future__ import annotations
 

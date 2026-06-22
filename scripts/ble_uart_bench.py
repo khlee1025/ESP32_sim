@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""BLE UART benchmark client for ESP32_SIM_BENCH."""
+"""BLE UART benchmark client for ESP32_sim slave firmware."""
 
 from __future__ import annotations
 
@@ -209,7 +209,7 @@ async def run_sink(args: argparse.Namespace) -> None:
 def parse_args(argv: list[str]) -> argparse.Namespace:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--address", help="BLE MAC/address. If omitted, scan by --name.")
-    parser.add_argument("--name", default="ESP32_SIM_BENCH-BLE", help="BLE advertised name")
+    parser.add_argument("--name", default="ESP32_SIM_SLAVE-BLE", help="BLE advertised name")
     parser.add_argument("--scan", action="store_true", help="List nearby BLE devices and exit")
     parser.add_argument("--scan-timeout", type=float, default=5.0)
     parser.add_argument("--packet-len", type=int, default=128, help="Payload bytes per frame")
